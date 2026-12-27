@@ -9,7 +9,7 @@
         "@module-federation/runtime": "^2.9.7",
         "@module-federation/vite": "^1.23.5",
         "@mui/icons-material": "^9.5.0",
-        "@mui/material": "^9.5.0",
+        "@mui/material": "^9.6.0",
         "@originjs/vite-plugin-federation": "^1.4.1",
         "@sentry/browser": "^11.7.0",
         "@types/react": "^19.3.4",
